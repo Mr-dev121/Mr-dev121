@@ -127,23 +127,27 @@ clean code, thoughtful interfaces, and shipping things that actually work.
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Mr-dev121&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mr-dev121&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mr-dev121&theme=tokyonight" width="100%" alt="GitHub profile summary" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Mr-dev121&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mr-dev121&theme=tokyonight" alt="GitHub stats" />
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mr-dev121&theme=tokyonight" alt="Top languages by repository" />
 </div>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Mr-dev121&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub trophies" />
+  <img src="https://streak-stats.demolab.com?user=Mr-dev121&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mr-dev121&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+  <img src="https://github-trophies.devomb.com/?username=Mr-dev121&theme=tokyonight&no-frame=true&no-bg=true&rank=-?&column=-1&margin-w=10" alt="GitHub achievements" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mr-dev121&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
 </div>
 
 ---
